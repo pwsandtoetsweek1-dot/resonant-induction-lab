@@ -1,4 +1,3 @@
-/opt/homebrew/Library/Homebrew/cmd/shellenv.sh: line 27: /bin/ps: Operation not permitted
 # Resonant induction lab
 
 An offline Python simulation for a 6 VWO profielwerkstuk on how distance, tuning, voltage and angle affect wireless energy transfer. Start with **Operating point** to see the coils, then open **Numerical checks** before interpreting a sweep.
