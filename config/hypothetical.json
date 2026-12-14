@@ -1,0 +1,54 @@
+{
+  "provenance": {
+    "scenario": "Hypothetical teaching example with assumed component values.",
+    "tx_rx": "Reported: six turns, 0.40 m nominal diameter, 1.0 mm wire. Model interprets diameter as the outer turn centreline and wire diameter as bare copper.",
+    "spacing_m": "Hypothetical radial centre-to-centre pitch of 2.0 mm.",
+    "pose": "Hypothetical centre separation and orientation.",
+    "primary": "Hypothetical L, C and effective AC resistance.",
+    "secondary": "Hypothetical L, C and effective AC resistance.",
+    "frequency_hz": "Provisional 33 kHz reference supplied by students.",
+    "source_v_rms": "Hypothetical sinusoidal AC source at link terminals.",
+    "load_ohm": "Hypothetical effective resistive AC load.",
+    "resistivity_ohm_m": "Estimated copper resistivity near 20 °C. Excludes leads and contacts.",
+    "conversion": "Unknown. Optional converter characteristics require independent measurements."
+  },
+  "tx": {
+    "diameter_m": 0.4,
+    "turns": 6,
+    "spacing_m": 0.002,
+    "wire_diameter_m": 0.001
+  },
+  "rx": {
+    "diameter_m": 0.4,
+    "turns": 6,
+    "spacing_m": 0.002,
+    "wire_diameter_m": 0.001
+  },
+  "pose": {
+    "distance_m": 0.15,
+    "x_m": 0,
+    "y_m": 0,
+    "tilt_rad": 0,
+    "azimuth_rad": 0
+  },
+  "primary": {
+    "l_h": 5e-05,
+    "c_f": 4.652028633716151e-07,
+    "r_ac_ohm": 0.4
+  },
+  "secondary": {
+    "l_h": 5e-05,
+    "c_f": 4.652028633716151e-07,
+    "r_ac_ohm": 0.4
+  },
+  "frequency_hz": 33000,
+  "source_v_rms": 1,
+  "load_ohm": 2,
+  "resistivity_ohm_m": 1.68e-08,
+  "segments": 64,
+  "conversion": {
+    "driver_efficiency": null,
+    "rectifier_efficiency": null,
+    "source_rms_per_dc_v": null
+  }
+}
